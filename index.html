@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habitly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <h1 class="logo">🌱 Habitly</h1>
+    <p class="date"><time datetime="2026-12-15">Tuesday, 15 December</time></p>
+  </header>
+
+  <main class="main">
+    <section class="stats" aria-label="Summary">
+      <article class="stat-card">
+        <p class="stat-label">Done today</p>
+        <p class="stat-value">3/5</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-label">Best streak</p>
+        <p class="stat-value">12 days</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-label">This week</p>
+        <p class="stat-value">78%</p>
+      </article>
+    </section>
+
+    <section class="habits">
+      <h2 class="section-title">Today's habits</h2>
+      <div class="habit-grid">
+        <article class="habit-card">
+          <p class="habit-emoji">💧</p>
+          <h3 class="habit-name">Drink water</h3>
+          <p class="habit-streak">7 days</p>
+          <button class="btn">Complete</button>
+        </article>
+        <article class="habit-card">
+          <p class="habit-emoji">📚</p>
+          <h3 class="habit-name">Read 20 pages</h3>
+          <p class="habit-streak">12 days</p>
+          <button class="btn">Complete</button>
+        </article>
+        <article class="habit-card">
+          <p class="habit-emoji">🏃</p>
+          <h3 class="habit-name">Morning run</h3>
+          <p class="habit-streak">5 days</p>
+          <button class="btn">Complete</button>
+        </article>
+        <article class="habit-card">
+          <p class="habit-emoji">🧘</p>
+          <h3 class="habit-name">Meditate</h3>
+          <p class="habit-streak">9 days</p>
+          <button class="btn">Complete</button>
+        </article>
+        <article class="habit-card">
+          <p class="habit-emoji">💻</p>
+          <h3 class="habit-name">Code for 1 hour</h3>
+          <p class="habit-streak">21 days</p>
+          <button class="btn">Complete</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with the CodGen Frontend Internship | codgen.in</p>
+  </footer>
+</body>
+
+</html>
