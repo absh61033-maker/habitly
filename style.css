@@ -15,6 +15,7 @@
   --space-6: 48px;
   --text-light: #cbd5e1;
   --teal-light: #ccfbf1;
+  --error: #dc2626;
 }
 
 * {
@@ -202,4 +203,120 @@ body {
   .habit-grid {
     gap: var(--space-4);
   }
+}
+
+/* Add habit form */
+.add-form {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.add-row {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.habit-input {
+  flex: 1;
+  padding: var(--space-2);
+  border: 1px solid var(--text-light);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--navy);
+}
+
+.habit-input:focus {
+  outline: 2px solid var(--teal);
+  border-color: var(--teal);
+}
+
+.btn-add {
+  width: auto;
+  margin-top: 0;
+  padding: var(--space-2) var(--space-3);
+}
+
+.emoji-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+.emoji-option {
+  font-size: 24px;
+  background: var(--bg);
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  padding: var(--space-1);
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.emoji-option:hover {
+  background: var(--teal-light);
+}
+
+.emoji-option.selected {
+  background: var(--teal-light);
+  border-color: var(--teal);
+}
+
+.form-message {
+  min-height: 24px;
+  margin-top: var(--space-1);
+  color: var(--error);
+  font-size: 14px;
+}
+
+.btn-delete {
+  margin-top: 0;
+  background: transparent;
+  color: var(--error);
+  border: 2px solid var(--error);
+}
+
+.btn-delete:hover {
+  background: var(--error);
+  color: var(--white);
+}
+
+.btn-done {
+  background: var(--navy);
+}
+
+.btn-done:hover {
+  background: var(--navy);
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--text-muted);
+  padding: var(--space-4);
+}
+
+/* Quote card */
+.quote-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-left: 4px solid var(--teal);
+  padding: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.quote-text {
+  font-size: 18px;
+  font-style: italic;
+}
+
+.quote-author {
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+  font-size: 14px;
 }

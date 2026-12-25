@@ -14,14 +14,19 @@
 <body>
   <header class="header">
     <h1 class="logo">🌱 Habitly</h1>
-    <p class="date"><time datetime="2026-12-15">Tuesday, 15 December</time></p>
+    <p class="date"><time id="today-date" datetime="2026-12-15">Tuesday, 15 December</time></p>
   </header>
 
   <main class="main">
+    <section class="quote-card" aria-label="Quote of the day">
+      <p class="quote-text" id="quote-text">Loading...</p>
+      <p class="quote-author" id="quote-author"></p>
+    </section>
+
     <section class="stats" aria-label="Summary">
       <article class="stat-card">
         <p class="stat-label">Done today</p>
-        <p class="stat-value">3/5</p>
+        <p class="stat-value" id="done-today">0/5</p>
       </article>
       <article class="stat-card">
         <p class="stat-label">Best streak</p>
@@ -35,44 +40,34 @@
 
     <section class="habits">
       <h2 class="section-title">Today's habits</h2>
-      <div class="habit-grid">
-        <article class="habit-card">
-          <p class="habit-emoji">💧</p>
-          <h3 class="habit-name">Drink water</h3>
-          <p class="habit-streak">7 days</p>
-          <button class="btn">Complete</button>
-        </article>
-        <article class="habit-card">
-          <p class="habit-emoji">📚</p>
-          <h3 class="habit-name">Read 20 pages</h3>
-          <p class="habit-streak">12 days</p>
-          <button class="btn">Complete</button>
-        </article>
-        <article class="habit-card">
-          <p class="habit-emoji">🏃</p>
-          <h3 class="habit-name">Morning run</h3>
-          <p class="habit-streak">5 days</p>
-          <button class="btn">Complete</button>
-        </article>
-        <article class="habit-card">
-          <p class="habit-emoji">🧘</p>
-          <h3 class="habit-name">Meditate</h3>
-          <p class="habit-streak">9 days</p>
-          <button class="btn">Complete</button>
-        </article>
-        <article class="habit-card">
-          <p class="habit-emoji">💻</p>
-          <h3 class="habit-name">Code for 1 hour</h3>
-          <p class="habit-streak">21 days</p>
-          <button class="btn">Complete</button>
-        </article>
-      </div>
+
+      <form class="add-form" id="add-form" autocomplete="off">
+        <div class="add-row">
+          <input type="text" id="habit-input" class="habit-input" placeholder="Add a new habit..." maxlength="30" aria-label="Habit name" />
+          <button type="submit" class="btn btn-add">Add</button>
+        </div>
+        <div class="emoji-row" id="emoji-row">
+          <button type="button" class="emoji-option selected" data-emoji="⭐">⭐</button>
+          <button type="button" class="emoji-option" data-emoji="🔥">🔥</button>
+          <button type="button" class="emoji-option" data-emoji="🎯">🎯</button>
+          <button type="button" class="emoji-option" data-emoji="🎨">🎨</button>
+          <button type="button" class="emoji-option" data-emoji="🎵">🎵</button>
+          <button type="button" class="emoji-option" data-emoji="🍎">🍎</button>
+          <button type="button" class="emoji-option" data-emoji="😴">😴</button>
+          <button type="button" class="emoji-option" data-emoji="✍️">✍️</button>
+        </div>
+        <p class="form-message" id="form-message" role="alert"></p>
+      </form>
+
+      <div class="habit-grid" id="habit-grid"></div>
     </section>
   </main>
 
   <footer class="footer">
     <p>Built with the CodGen Frontend Internship | codgen.in</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 
 </html>
